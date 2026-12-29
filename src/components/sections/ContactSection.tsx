@@ -6,6 +6,7 @@ import { motion } from "framer-motion";
 import {
   Check,
   Copy,
+  FileText,
   Mail,
   MapPin,
   Phone,
@@ -154,13 +155,13 @@ export function ContactSection() {
               </div>
             </div>
 
-            <div className="mt-8 flex items-center gap-3 border-t border-white/10 pt-6">
+            <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-white/10 pt-6">
               <a
                 href={PROFILE.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cursor="OPEN"
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/5 py-2.5 text-xs font-medium text-slate-200 transition hover:border-cyan-400/40 hover:text-cyan-200"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-3 py-2.5 text-xs font-medium text-slate-200 transition hover:border-cyan-400/40 hover:text-cyan-200"
               >
                 <LinkedInIcon className="h-4 w-4 text-cyan-300" />
                 LinkedIn
@@ -170,10 +171,20 @@ export function ContactSection() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cursor="OPEN"
-                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/5 py-2.5 text-xs font-medium text-slate-200 transition hover:border-violet-400/40 hover:text-violet-200"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-3 py-2.5 text-xs font-medium text-slate-200 transition hover:border-violet-400/40 hover:text-violet-200"
               >
                 <GitHubIcon className="h-4 w-4 text-violet-300" />
                 GitHub
+              </a>
+              <a
+                href={PROFILE.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="RESUME"
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-2xl border border-cyan-400/30 bg-cyan-400/10 px-3 py-2.5 text-xs font-medium text-cyan-200 transition hover:border-cyan-400/60 hover:bg-cyan-400/20"
+              >
+                <FileText className="h-4 w-4 text-cyan-300" />
+                Resume
               </a>
             </div>
           </TiltCard3D>

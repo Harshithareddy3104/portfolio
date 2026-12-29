@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowDownRight, Mail, MapPin } from "lucide-react";
+import { ArrowDownRight, FileText, Mail, MapPin } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/ui/BrandIcons";
 import { HERO_METRICS, PROFILE } from "@/data/portfolio";
 import { OrbitalPortrait } from "@/components/ui/OrbitalPortrait";
@@ -115,6 +115,16 @@ export function HeroSection() {
               >
                 <GitHubIcon className="h-3.5 w-3.5 text-violet-300" />
                 <span>GitHub</span>
+              </a>
+              <a
+                href={PROFILE.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="RESUME"
+                className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/25 bg-cyan-400/10 px-3.5 py-1.5 text-cyan-200 transition hover:border-cyan-400/55 hover:bg-cyan-400/20"
+              >
+                <FileText className="h-3.5 w-3.5 text-cyan-300" />
+                <span>Resume</span>
               </a>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3.5 py-1.5 text-slate-300">
                 <MapPin className="h-3.5 w-3.5 text-emerald-300" />

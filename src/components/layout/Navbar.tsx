@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { Menu, X, Sparkles, ArrowUpRight } from "lucide-react";
+import { Menu, X, Sparkles, ArrowUpRight, FileText } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 
@@ -112,6 +112,17 @@ export function Navbar({ intensity, onToggleIntensity }: NavbarProps) {
             <span>3D: {intensity === "high" ? "MAX" : "CALM"}</span>
           </button>
 
+          <a
+            href={PROFILE.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cursor="RESUME"
+            className="hidden items-center gap-1.5 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3.5 py-1.5 font-mono text-[11px] font-medium text-cyan-200 transition hover:border-cyan-400/60 hover:bg-cyan-400/20 sm:inline-flex"
+          >
+            <FileText className="h-3 w-3 text-cyan-300" />
+            <span>Resume</span>
+          </a>
+
           <MagneticButton
             href="#contact"
             cursorLabel="HIRE"
@@ -145,6 +156,19 @@ export function Navbar({ intensity, onToggleIntensity }: NavbarProps) {
               {item.label}
             </a>
           ))}
+          <a
+            href={PROFILE.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setMobileOpen(false)}
+            className="mt-1 flex items-center justify-between rounded-2xl border border-cyan-400/25 bg-cyan-400/10 px-4 py-2.5 text-sm font-medium text-cyan-200 transition hover:bg-cyan-400/20"
+          >
+            <span className="inline-flex items-center gap-2">
+              <FileText className="h-4 w-4 text-cyan-300" />
+              Resume (PDF)
+            </span>
+            <ArrowUpRight className="h-4 w-4 text-cyan-300" />
+          </a>
           <button
             type="button"
             onClick={() => {

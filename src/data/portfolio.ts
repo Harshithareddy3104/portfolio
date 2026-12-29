@@ -47,8 +47,11 @@ export const PROFILE = {
   location: "Hyderabad, India",
   phone: "+91 9346220032",
   email: "harshithareddy.mittapally@gmail.com",
-  linkedinUrl: "https://www.linkedin.com/",
-  githubUrl: "https://github.com/",
+  linkedinUrl: "https://www.linkedin.com/in/harshitha-mittapally-2bb516325/",
+  githubUrl: "https://github.com/Harshithareddy3104",
+  resumeUrl: "/resume/Mittapalli-Harshitha-Resume.pdf",
+  fraudDetectionRepoUrl:
+    "https://github.com/Harshithareddy3104/bank-fraud-detection-flask",
   portraitSrc: "/images/harshitha-portrait.jpg",
   roundPortraitSrc: "/images/harshitha-round.png",
   summary:
@@ -85,7 +88,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     id: "backend",
     label: "Backend",
     accent: "emerald",
-    items: ["Django", "RestAPI"],
+    items: ["Django", "REST API"],
   },
   {
     id: "aiml",
@@ -154,7 +157,7 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
     liveUrl: "#projects",
-    githubUrl: "https://github.com/",
+    githubUrl: "https://github.com/Harshithareddy3104/expense-tracker",
   },
   {
     id: "movie-search",
@@ -186,7 +189,7 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
     liveUrl: "#projects",
-    githubUrl: "https://github.com/",
+    githubUrl: "https://github.com/Harshithareddy3104/movie-search-app",
   },
   {
     id: "hotel-sentiment",
@@ -218,7 +221,8 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
     liveUrl: "#projects",
-    githubUrl: "https://github.com/",
+    githubUrl:
+      "https://github.com/Harshithareddy3104/Hotel-Review-Analysis-Using-Deep-Learning",
   },
 ];
 

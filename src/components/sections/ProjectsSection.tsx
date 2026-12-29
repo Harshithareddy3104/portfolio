@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, CheckCircle2, Cpu, Sparkles } from "lucide-react";
 import { GitHubIcon } from "@/components/ui/BrandIcons";
-import { PROJECTS, type ProjectItem } from "@/data/portfolio";
+import { PROFILE, PROJECTS, type ProjectItem } from "@/data/portfolio";
 import { TiltCard3D } from "@/components/ui/TiltCard3D";
 import { ProjectModal } from "@/components/ui/ProjectModal";
 
@@ -185,11 +185,14 @@ export function ProjectsSection() {
                 </div>
               </div>
               <a
-                href="#contact"
-                data-cursor="TALK"
-                className="shrink-0 rounded-full border border-violet-400/35 bg-violet-500/15 px-5 py-2.5 font-mono text-xs font-medium text-violet-200 transition hover:bg-violet-500/25"
+                href={PROFILE.fraudDetectionRepoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="CODE"
+                className="inline-flex shrink-0 items-center gap-2 rounded-full border border-violet-400/35 bg-violet-500/15 px-5 py-2.5 font-mono text-xs font-medium text-violet-200 transition hover:bg-violet-500/25"
               >
-                Discuss ML Projects
+                <GitHubIcon className="h-3.5 w-3.5" />
+                <span>View Fraud Detection Repo</span>
               </a>
             </div>
           </TiltCard3D>
